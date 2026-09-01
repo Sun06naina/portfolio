@@ -265,7 +265,7 @@ export default function Home() {
                 role:{" "}
 
                 <span className="green">
-                  "Full Stack Developer"
+                  "Full Stack Developer and AI Enthusiast"
                 </span>,
 
               </p>
@@ -742,6 +742,7 @@ export default function Home() {
             title="Blood Bridge AI"
             description="A multi-agent blood donation platform that helps users find suitable donors and hospitals based on blood group, location and emergency status."
             tech="Python • Flask • Pandas • Ollama"
+            live = "https://blood-bridge-ai-psi.vercel.app/"
             github="https://github.com/Sun06naina/Blood_Bridge_AI"
           />
 
